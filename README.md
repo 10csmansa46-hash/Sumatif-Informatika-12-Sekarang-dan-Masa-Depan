@@ -1,0 +1,1 @@
+# Sumatif-Informatika-12-Sekarang-dan-Masa-Depan
